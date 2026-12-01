@@ -126,7 +126,7 @@ export const AwsArchitectureView: React.FC<Props> = ({ aws }) => {
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <span className="rounded-full bg-red-100 px-3 py-1 text-xs font-bold text-red-800">
-              CHƯƠNG 2 — KIẾN TRÚC HỆ THỐNG PTIT LMS TRÊN AWS (CLO1)
+              CHƯƠNG 2 — KIẾN TRÚC HỆ THỐNG QUẢN LÝ HỌC TẬP CỦA PTIT TRÊN AWS (CLO1)
             </span>
             <h2 className="mt-2 text-2xl font-bold text-slate-900">
               Mô hình Kiến trúc Multi-AZ Độ sẵn sàng cao (High Availability)

@@ -88,7 +88,7 @@ export default function App() {
         <div className="text-center">
           <div className="mx-auto h-10 w-10 animate-spin rounded-full border-4 border-red-700 border-t-transparent" />
           <p className="mt-3 text-sm font-semibold text-slate-600">
-            Đang kết nối hệ thống PTIT LMS trên AWS (ap-southeast-1)...
+            Đang kết nối Hệ thống quản lý học tập của PTIT trên AWS (ap-southeast-1)...
           </p>
         </div>
       </div>
@@ -118,7 +118,9 @@ export default function App() {
               <GraduationCap className="h-6 w-6" />
             </div>
             <div>
-              <div className="text-base leading-tight font-extrabold tracking-tight">PTIT LMS</div>
+              <div className="text-sm leading-tight font-extrabold tracking-tight">
+                Hệ thống quản lý học tập của PTIT
+              </div>
               <div className="text-[11px] text-red-100">Powered by AWS Cloud</div>
             </div>
           </div>
@@ -131,7 +133,7 @@ export default function App() {
         <div className="flex-1 space-y-6 overflow-y-auto px-3.5 py-5">
           <div>
             <div className="px-2.5 text-[11px] font-bold tracking-wider text-slate-400 uppercase">
-              Cổng Học tập Sinh viên & GV
+              Cổng Học tập PTIT
             </div>
             <nav className="mt-2 space-y-1">
               {lmsNav.map((item) => {
@@ -229,10 +231,10 @@ export default function App() {
             </button>
             <div>
               <div className="text-sm font-bold text-slate-900">
-                Học viện Công nghệ Bưu chính Viễn thông (PTIT)
+                Hệ thống quản lý học tập của PTIT
               </div>
               <div className="text-xs text-slate-500">
-                Hệ thống Quản lý Học tập Đám mây • Tích hợp Hệ Cao đẳng TTTT (từ 15/11/2026)
+                Học viện Công nghệ Bưu chính Viễn thông • Tích hợp Hệ Cao đẳng TTTT (từ 15/11/2026)
               </div>
             </div>
           </div>

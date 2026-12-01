@@ -189,7 +189,7 @@ export const AwsDisasterRecoveryView: React.FC<Props> = ({ aws, onRefresh }) => 
               <div className="mt-6 flex flex-col items-center justify-center rounded-xl border border-dashed border-slate-300 bg-slate-50 py-12 text-center">
                 <ShieldCheck className="h-10 w-10 text-emerald-600" />
                 <p className="mt-3 font-bold text-slate-800">
-                  Hệ thống PTIT LMS đang vận hành bình thường (100% Healthy)
+                  Hệ thống quản lý học tập của PTIT đang vận hành bình thường (100% Healthy)
                 </p>
                 <p className="mt-1 max-w-md text-xs text-slate-500">
                   Nhấn vào một trong 3 nút diễn tập sự cố phía trên để xem hệ thống tự động phát hiện, chuyển đổi dự phòng và xác minh khôi phục theo thời gian thực.
