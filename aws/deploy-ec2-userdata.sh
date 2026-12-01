@@ -9,7 +9,7 @@ curl -fsSL https://rpm.nodesource.com/setup_22.x | bash -
 dnf install -y nodejs
 
 # 2. Clone ma nguon tu GitHub (THAY URL REPO CUA BAN VAO DAY)
-REPO_URL="https://github.com/<USERNAME>/ptit-lms-aws.git"
+REPO_URL="https://github.com/hoangthanh04062006-arch/he-thong-quan-ly-hoc-tap-ptit-aws.git"
 mkdir -p /opt/ptit-lms
 git clone "$REPO_URL" /opt/ptit-lms
 cd /opt/ptit-lms
